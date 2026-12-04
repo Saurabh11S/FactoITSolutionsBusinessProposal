@@ -27,4 +27,5 @@ if ($LASTEXITCODE -eq 0) { 'No agent changes to push.'; return }
 git -C $repo diff --cached --stat | Select-Object -Last 1
 git -C $repo commit -q -m $Message -m 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
 git -C $repo push -q origin $branch
-"Pushed factoit-agent to $branch."
+git -C $repo push -q origin "${branch}:main"
+"Pushed factoit-agent to $branch and main."

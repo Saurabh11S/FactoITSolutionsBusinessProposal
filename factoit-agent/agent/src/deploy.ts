@@ -159,6 +159,9 @@ export async function deployPreviews(store: Store, opts: { dryRun?: boolean; id?
       }
       console.log(`deploy: pushed to ${s.branch}: ${msg}`)
       store.record('-', 'deploy', msg)
+      // Keep main in step (fast-forward only), so Vercel's new-project folder picker, which reads main, lists new businesses.
+      const main = git(repo, ['push', '-q', 'origin', `${s.branch}:main`])
+      if (!main.ok) console.warn(`  main was not updated (it has its own commits?): ${main.out.split('\n')[0]}`)
     }
   }
 
