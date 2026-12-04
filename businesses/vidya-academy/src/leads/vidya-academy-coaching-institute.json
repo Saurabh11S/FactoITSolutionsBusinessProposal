@@ -1,0 +1,247 @@
+{
+  "slug": "vidya-academy-coaching-institute",
+  "langs": [
+    "en",
+    "hi"
+  ],
+  "expires": "2026-12-18",
+  "sourceNote": "Rating and details from the public Google Maps listing, December 2026.",
+  "business": {
+    "name": "Vidya Academy - Coaching institute",
+    "nameHi": "विद्या एकेडमी - कोचिंग इंस्टीट्यूट",
+    "category": "Coaching Center",
+    "area": "Indirapuram",
+    "city": "Ghaziabad",
+    "address": "Sai Chowk, 252, Shakti Khand III, Indirapuram, Ghaziabad, Uttar Pradesh 201014 ",
+    "phoneDisplay": "099117 30731",
+    "phoneTel": "+919911730731",
+    "whatsapp": "919911730731",
+    "rating": 4.5,
+    "reviews": 94,
+    "hours": "Mon–Sat 10 AM–8 PM, Sun 4–8 PM ",
+    "website": "",
+    "lat": 28.6482638,
+    "lng": 77.3657057,
+    "mapsUrl": "https://www.google.com/maps/place/Vidya+Academy+-+Coaching+institute/data=!4m7!3m6!1s0x390cfb1d5f5c0161:0x39ab042e69bd470e!8m2!3d28.6482638!4d77.3657057!16s%2Fg%2F11swpdy8j9!19sChIJYQFcXx37DDkRDke9aS4Eqzk?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMS4wIJJjKgBIAVAD&rclk=1"
+  },
+  "en": {
+    "hero": {
+      "kicker": "Coaching institute · Indirapuram",
+      "title": "Clear concepts,",
+      "titleAccent": "confident students.",
+      "lead": "Small batches, patient teachers and regular tests at Sai Chowk, Indirapuram. Book a demo class and see how we teach."
+    },
+    "marquee": [
+      "Small batches",
+      "Personal attention",
+      "Concept clarity",
+      "Regular tests",
+      "Doubt clearing",
+      "Interactive classes"
+    ],
+    "highlights": [
+      {
+        "title": "Teachers who make concepts clear",
+        "text": "Students say difficult topics become easy to understand, thanks to patient, knowledgeable teachers."
+      },
+      {
+        "title": "Small batches",
+        "text": "Reviewers mention small batch sizes, so every student gets individual attention."
+      },
+      {
+        "title": "Doubts cleared",
+        "text": "Classes focus on problem-solving and clearing doubts, students say."
+      },
+      {
+        "title": "Regular tests",
+        "text": "Well-organised study material and regular tests keep preparation on track."
+      }
+    ],
+    "courses": [
+      {
+        "name": "Maths",
+        "detail": "Class 9–12"
+      },
+      {
+        "name": "Accountancy",
+        "detail": "Class 12"
+      }
+    ],
+    "batches": [],
+    "faculty": [
+      {
+        "name": "Prashant Sharma Sir",
+        "role": "Maths"
+      },
+      {
+        "name": "Shankie Sir",
+        "role": "Accountancy"
+      }
+    ],
+    "results": [],
+    "fees": [],
+    "reviewThemes": [
+      "Clear concepts",
+      "Patient teachers",
+      "Small batches",
+      "Personal attention",
+      "Regular tests",
+      "Helpful staff"
+    ],
+    "reviewCards": [
+      {
+        "tag": "Student",
+        "text": "A student says the teachers explain every concept clearly and give personal attention to each student."
+      },
+      {
+        "tag": "Maths",
+        "text": "One student has studied maths here since Class 9 and calls the teachers experienced, helpful and supportive."
+      },
+      {
+        "tag": "Classes",
+        "text": "Reviewers describe interactive classes with a focus on concept clarity, problem-solving and quick doubt clearing."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I book a demo class?",
+        "a": "Tap Book a demo class and send the message on WhatsApp. The academy will confirm a time."
+      },
+      {
+        "q": "Which subjects do you teach?",
+        "a": "Students in reviews mention Maths for Class 9–12 and Accountancy for Class 12. Ask on WhatsApp about other subjects and classes."
+      },
+      {
+        "q": "What are the timings?",
+        "a": "The academy is open Monday to Saturday, 10 AM to 8 PM, and Sunday 4 to 8 PM (as listed on Google). Batch times are shared on WhatsApp."
+      },
+      {
+        "q": "What are the fees?",
+        "a": "Fees depend on the class and subject. The academy shares them directly on WhatsApp."
+      }
+    ],
+    "demoMessage": "Hi Vidya Academy, I would like to book a demo class.",
+    "beforeAfter": {
+      "today": [
+        "Name, rating and phone number only",
+        "No subjects, classes or batch timings listed",
+        "Parents have to call to ask everything"
+      ],
+      "withSite": [
+        "Subjects, teachers and timings in one place",
+        "Book a demo class on WhatsApp in one tap",
+        "Easy to find when parents search on Google"
+      ]
+    }
+  },
+  "hi": {
+    "hero": {
+      "kicker": "कोचिंग इंस्टीट्यूट · इंदिरापुरम",
+      "title": "साफ़ कॉन्सेप्ट,",
+      "titleAccent": "आत्मविश्वासी छात्र।",
+      "lead": "इंदिरापुरम के साई चौक पर छोटे बैच, धैर्यवान टीचर और नियमित टेस्ट। डेमो क्लास बुक करें और खुद देखें हम कैसे पढ़ाते हैं।"
+    },
+    "marquee": [
+      "छोटे बैच",
+      "हर छात्र पर ध्यान",
+      "साफ़ कॉन्सेप्ट",
+      "नियमित टेस्ट",
+      "डाउट क्लियरिंग",
+      "इंटरैक्टिव क्लास"
+    ],
+    "highlights": [
+      {
+        "title": "कॉन्सेप्ट साफ़ करने वाले टीचर",
+        "text": "छात्र बताते हैं कि धैर्यवान और जानकार टीचरों की वजह से कठिन टॉपिक भी आसान लगते हैं।"
+      },
+      {
+        "title": "छोटे बैच",
+        "text": "रिव्यू में छोटे बैच का ज़िक्र है, जिससे हर छात्र पर अलग से ध्यान दिया जाता है।"
+      },
+      {
+        "title": "डाउट तुरंत दूर",
+        "text": "छात्रों के अनुसार क्लास में प्रॉब्लम-सॉल्विंग और डाउट क्लियर करने पर ज़ोर रहता है।"
+      },
+      {
+        "title": "नियमित टेस्ट",
+        "text": "व्यवस्थित स्टडी मटीरियल और नियमित टेस्ट से तैयारी सही दिशा में रहती है।"
+      }
+    ],
+    "courses": [
+      {
+        "name": "गणित (Maths)",
+        "detail": "कक्षा 9–12"
+      },
+      {
+        "name": "अकाउंटेंसी",
+        "detail": "कक्षा 12"
+      }
+    ],
+    "batches": [],
+    "faculty": [
+      {
+        "name": "प्रशांत शर्मा सर",
+        "role": "गणित"
+      },
+      {
+        "name": "शैंकी सर",
+        "role": "अकाउंटेंसी"
+      }
+    ],
+    "results": [],
+    "fees": [],
+    "reviewThemes": [
+      "साफ़ कॉन्सेप्ट",
+      "धैर्यवान टीचर",
+      "छोटे बैच",
+      "व्यक्तिगत ध्यान",
+      "नियमित टेस्ट",
+      "मददगार स्टाफ़"
+    ],
+    "reviewCards": [
+      {
+        "tag": "छात्र",
+        "text": "एक छात्र बताते हैं कि टीचर हर कॉन्सेप्ट साफ़ समझाते हैं और हर छात्र पर अलग से ध्यान देते हैं।"
+      },
+      {
+        "tag": "गणित",
+        "text": "एक छात्र कक्षा 9 से यहाँ गणित पढ़ रहे हैं और टीचरों को अनुभवी, मददगार और सहयोगी बताते हैं।"
+      },
+      {
+        "tag": "क्लास",
+        "text": "रिव्यू में इंटरैक्टिव क्लास, कॉन्सेप्ट क्लैरिटी, प्रॉब्लम-सॉल्विंग और जल्दी डाउट क्लियर होने की बात है।"
+      }
+    ],
+    "faq": [
+      {
+        "q": "डेमो क्लास कैसे बुक करें?",
+        "a": "डेमो क्लास बुक करें बटन दबाएँ और WhatsApp पर मैसेज भेजें। एकेडमी समय बता देगी।"
+      },
+      {
+        "q": "कौन से विषय पढ़ाते हैं?",
+        "a": "रिव्यू में छात्र कक्षा 9–12 गणित और कक्षा 12 अकाउंटेंसी का ज़िक्र करते हैं। बाकी विषयों और कक्षाओं के लिए WhatsApp पर पूछें।"
+      },
+      {
+        "q": "टाइमिंग क्या है?",
+        "a": "एकेडमी सोमवार से शनिवार सुबह 10 से रात 8 बजे और रविवार शाम 4 से 8 बजे तक खुली रहती है (Google के अनुसार)। बैच का समय WhatsApp पर बताया जाता है।"
+      },
+      {
+        "q": "फीस कितनी है?",
+        "a": "फीस कक्षा और विषय पर निर्भर है। एकेडमी WhatsApp पर सीधे बताती है।"
+      }
+    ],
+    "demoMessage": "नमस्ते विद्या एकेडमी, मैं डेमो क्लास बुक करना चाहता/चाहती हूँ।",
+    "beforeAfter": {
+      "today": [
+        "सिर्फ़ नाम, रेटिंग और फ़ोन नंबर",
+        "विषय, कक्षाएँ या बैच टाइमिंग की जानकारी नहीं",
+        "अभिभावकों को हर बात के लिए कॉल करना पड़ता है"
+      ],
+      "withSite": [
+        "विषय, टीचर और टाइमिंग एक जगह",
+        "एक टैप में WhatsApp पर डेमो क्लास बुकिंग",
+        "Google पर खोजने पर आसानी से मिलें"
+      ]
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "slug": "manthan-academy-indirapuram",
+  "langs": [
+    "en",
+    "hi"
+  ],
+  "expires": "2026-12-18",
+  "sourceNote": "Rating and details from the public Google Maps listing, December 2026.",
+  "business": {
+    "name": "Manthan Academy indirapuram",
+    "nameHi": "मंथन एकेडमी इंदिरापुरम",
+    "category": "Coaching Center",
+    "area": "Indirapuram",
+    "city": "Ghaziabad",
+    "address": "802, Niti Khand I, Indirapuram, Ghaziabad, Uttar Pradesh 201014 ",
+    "phoneDisplay": "095556 19249",
+    "phoneTel": "+919555619249",
+    "whatsapp": "919555619249",
+    "rating": 5,
+    "reviews": 29,
+    "hours": "Mon–Sat 11:30 AM–8 PM, Sun Closed ",
+    "website": "",
+    "lat": 28.6415685,
+    "lng": 77.3638127,
+    "mapsUrl": "https://www.google.com/maps/place/Manthan+Academy+indirapuram/data=!4m7!3m6!1s0x390cfb63553c7eb3:0xeecb8739b5387ef7!8m2!3d28.6415685!4d77.3638127!16s%2Fg%2F11zjlgsx90!19sChIJs348VWP7DDkR9344tTmHy-4?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMS4wIJJjKgBIAVAD&rclk=1"
+  },
+  "en": {
+    "hero": {
+      "kicker": "Maths & Physics · Indirapuram",
+      "title": "Difficult topics,",
+      "titleAccent": "made simple.",
+      "lead": "Concept clarity, individual guidance and consistent practice in Niti Khand I, Indirapuram. Book a demo class and meet the teachers."
+    },
+    "marquee": [
+      "Concept clarity",
+      "Individual guidance",
+      "Consistent practice",
+      "Maths",
+      "Physics",
+      "Doubt support"
+    ],
+    "highlights": [
+      {
+        "title": "Teaching that makes it click",
+        "text": "Students say even difficult Maths and Physics topics feel simple the way they are taught here."
+      },
+      {
+        "title": "Individual guidance",
+        "text": "The academy focuses on concept clarity, individual guidance and consistent practice."
+      },
+      {
+        "title": "Help whenever you're stuck",
+        "text": "Reviewers mention teachers who help whenever they have a doubt."
+      },
+      {
+        "title": "Growth beyond marks",
+        "text": "One student says joining changed how they think, learn and handle difficult situations."
+      }
+    ],
+    "courses": [
+      {
+        "name": "Maths",
+        "detail": ""
+      },
+      {
+        "name": "Physics",
+        "detail": ""
+      }
+    ],
+    "batches": [],
+    "faculty": [
+      {
+        "name": "Kailash Sir",
+        "role": "Maths"
+      },
+      {
+        "name": "Maan Sir",
+        "role": "Physics"
+      },
+      {
+        "name": "Karan Sir",
+        "role": "Teacher"
+      },
+      {
+        "name": "Ashish Sir",
+        "role": "Teacher"
+      },
+      {
+        "name": "Sumit Sir",
+        "role": "Teacher"
+      }
+    ],
+    "results": [],
+    "fees": [],
+    "reviewThemes": [
+      "Clear explanations",
+      "Supportive teachers",
+      "Easy to understand",
+      "Personal growth",
+      "Highly recommended"
+    ],
+    "reviewCards": [
+      {
+        "tag": "Maths",
+        "text": "A student says Kailash Sir explains every concept so clearly that even hard maths topics become easy."
+      },
+      {
+        "tag": "Physics",
+        "text": "Another student learns maths and physics here and likes how both teachers make difficult ideas feel simple."
+      },
+      {
+        "tag": "Growth",
+        "text": "One student says they have changed a lot since joining, not only in studies but in how they learn and think."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I book a demo class?",
+        "a": "Tap Book a demo class and send the message on WhatsApp. The academy will confirm a time."
+      },
+      {
+        "q": "Which subjects do you teach?",
+        "a": "Students in reviews mention Maths and Physics. Ask on WhatsApp about classes and other subjects."
+      },
+      {
+        "q": "What are the timings?",
+        "a": "Open Monday to Saturday, 11:30 AM to 8 PM; closed on Sunday (as listed on Google). Batch times are shared on WhatsApp."
+      },
+      {
+        "q": "What are the fees?",
+        "a": "Fees depend on the class and subject. The academy shares them directly on WhatsApp."
+      }
+    ],
+    "demoMessage": "Hi Manthan Academy, I would like to book a demo class.",
+    "beforeAfter": {
+      "today": [
+        "Name, rating and phone number only",
+        "No subjects, teachers or batch timings listed",
+        "Parents have to call to ask everything"
+      ],
+      "withSite": [
+        "Subjects, teachers and timings in one place",
+        "Book a demo class on WhatsApp in one tap",
+        "Easy to find when parents search on Google"
+      ]
+    }
+  },
+  "hi": {
+    "hero": {
+      "kicker": "गणित और फिज़िक्स · इंदिरापुरम",
+      "title": "कठिन टॉपिक,",
+      "titleAccent": "आसान तरीके से।",
+      "lead": "इंदिरापुरम के नीति खंड I में साफ़ कॉन्सेप्ट, हर छात्र पर ध्यान और लगातार अभ्यास। डेमो क्लास बुक करें और टीचरों से मिलें।"
+    },
+    "marquee": [
+      "साफ़ कॉन्सेप्ट",
+      "हर छात्र पर ध्यान",
+      "लगातार अभ्यास",
+      "गणित",
+      "फिज़िक्स",
+      "डाउट सपोर्ट"
+    ],
+    "highlights": [
+      {
+        "title": "पढ़ाने का आसान तरीका",
+        "text": "छात्र बताते हैं कि यहाँ गणित और फिज़िक्स के कठिन टॉपिक भी आसान लगने लगते हैं।"
+      },
+      {
+        "title": "हर छात्र पर ध्यान",
+        "text": "एकेडमी साफ़ कॉन्सेप्ट, व्यक्तिगत मार्गदर्शन और लगातार अभ्यास पर ज़ोर देती है।"
+      },
+      {
+        "title": "डाउट हो तो हमेशा मदद",
+        "text": "रिव्यू में बताया गया है कि डाउट होने पर टीचर हमेशा मदद करते हैं।"
+      },
+      {
+        "title": "नंबरों से आगे की सीख",
+        "text": "एक छात्र के अनुसार यहाँ आकर उनके सोचने, सीखने और मुश्किलों से निपटने का तरीका बदला है।"
+      }
+    ],
+    "courses": [
+      {
+        "name": "गणित (Maths)",
+        "detail": ""
+      },
+      {
+        "name": "फिज़िक्स (Physics)",
+        "detail": ""
+      }
+    ],
+    "batches": [],
+    "faculty": [
+      {
+        "name": "कैलाश सर",
+        "role": "गणित"
+      },
+      {
+        "name": "मान सर",
+        "role": "फिज़िक्स"
+      },
+      {
+        "name": "करण सर",
+        "role": "टीचर"
+      },
+      {
+        "name": "आशीष सर",
+        "role": "टीचर"
+      },
+      {
+        "name": "सुमित सर",
+        "role": "टीचर"
+      }
+    ],
+    "results": [],
+    "fees": [],
+    "reviewThemes": [
+      "साफ़ समझाना",
+      "मददगार टीचर",
+      "आसान पढ़ाई",
+      "व्यक्तिगत विकास",
+      "छात्रों की पसंद"
+    ],
+    "reviewCards": [
+      {
+        "tag": "गणित",
+        "text": "एक छात्र कहते हैं कि कैलाश सर हर कॉन्सेप्ट इतना साफ़ समझाते हैं कि गणित के कठिन टॉपिक भी आसान हो जाते हैं।"
+      },
+      {
+        "tag": "फिज़िक्स",
+        "text": "एक और छात्र यहाँ गणित और फिज़िक्स पढ़ते हैं और बताते हैं कि दोनों टीचर कठिन बातें भी सरल बना देते हैं।"
+      },
+      {
+        "tag": "विकास",
+        "text": "एक छात्र के अनुसार जुड़ने के बाद उनमें बहुत बदलाव आया है, पढ़ाई में भी और सोचने-सीखने के तरीके में भी।"
+      }
+    ],
+    "faq": [
+      {
+        "q": "डेमो क्लास कैसे बुक करें?",
+        "a": "डेमो क्लास बुक करें बटन दबाएँ और WhatsApp पर मैसेज भेजें। एकेडमी समय बता देगी।"
+      },
+      {
+        "q": "कौन से विषय पढ़ाते हैं?",
+        "a": "रिव्यू में छात्र गणित और फिज़िक्स का ज़िक्र करते हैं। कक्षाओं और बाकी विषयों के लिए WhatsApp पर पूछें।"
+      },
+      {
+        "q": "टाइमिंग क्या है?",
+        "a": "सोमवार से शनिवार सुबह 11:30 से रात 8 बजे तक, रविवार बंद (Google के अनुसार)। बैच का समय WhatsApp पर बताया जाता है।"
+      },
+      {
+        "q": "फीस कितनी है?",
+        "a": "फीस कक्षा और विषय पर निर्भर है। एकेडमी WhatsApp पर सीधे बताती है।"
+      }
+    ],
+    "demoMessage": "नमस्ते मंथन एकेडमी, मैं डेमो क्लास बुक करना चाहता/चाहती हूँ।",
+    "beforeAfter": {
+      "today": [
+        "सिर्फ़ नाम, रेटिंग और फ़ोन नंबर",
+        "विषय, टीचर या बैच टाइमिंग की जानकारी नहीं",
+        "अभिभावकों को हर बात के लिए कॉल करना पड़ता है"
+      ],
+      "withSite": [
+        "विषय, टीचर और टाइमिंग एक जगह",
+        "एक टैप में WhatsApp पर डेमो क्लास बुकिंग",
+        "Google पर खोजने पर आसानी से मिलें"
+      ]
+    }
+  }
+}
