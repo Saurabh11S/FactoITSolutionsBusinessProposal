@@ -1,0 +1,16 @@
+{
+  "framework": null,
+  "installCommand": "echo \"Each business installs its own dependencies in scripts/build-all.mjs\"",
+  "buildCommand": "node scripts/build-all.mjs",
+  "outputDirectory": "dist",
+  "rewrites": [{ "source": "/:business/:path*", "destination": "/:business/index.html" }],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ]
+}

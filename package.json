@@ -1,0 +1,11 @@
+{
+  "name": "factoit-business-previews",
+  "private": true,
+  "description": "All business previews built into one site (dist/<business>/). Each business folder also builds on its own.",
+  "scripts": {
+    "build": "node scripts/build-all.mjs"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

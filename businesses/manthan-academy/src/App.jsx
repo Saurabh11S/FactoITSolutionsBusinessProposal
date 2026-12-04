@@ -36,7 +36,8 @@ function slugFromPath() {
 const ONLY = Object.keys(LEADS).length === 1 ? Object.keys(LEADS)[0].replace(/^\.\/leads\/|\.json$/g, '') : ''
 
 export default function App() {
-  const slug = slugFromPath() || ONLY
+  // A single-business build may be served under a sub-path (e.g. /vidya-academy/), so it always shows its one lead.
+  const slug = ONLY || slugFromPath()
   const [state, setState] = useState({ status: slug ? 'loading' : 'home', data: null })
   const [lang, setLang] = useState('en')
 
