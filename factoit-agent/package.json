@@ -1,0 +1,22 @@
+{
+  "name": "factoit-agent",
+  "private": true,
+  "version": "0.1.0",
+  "description": "FactoIT client acquisition agent: find, score, build previews, approve, follow up.",
+  "type": "module",
+  "workspaces": [
+    "agent",
+    "template"
+  ],
+  "scripts": {
+    "agent": "npm run cli --workspace agent --",
+    "dashboard": "npm run dashboard --workspace agent",
+    "test": "npm test --workspace agent",
+    "typecheck": "npm run typecheck --workspace agent",
+    "template:dev": "npm run dev --workspace template",
+    "template:build": "npm run build --workspace template"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "sample-coaching",
+  "langs": ["en", "hi"],
+  "expires": "2099-12-31",
+  "sourceNote": "Sample data for testing the template. Not a real business.",
+  "business": {
+    "name": "Sample Coaching Centre",
+    "nameHi": "सैंपल कोचिंग सेंटर",
+    "category": "Coaching centre",
+    "area": "Indirapuram",
+    "city": "Ghaziabad",
+    "address": "Shop 12, Sample Market, Indirapuram, Ghaziabad, Uttar Pradesh 201014",
+    "phoneDisplay": "098765 43210",
+    "phoneTel": "+919876543210",
+    "whatsapp": "919876543210",
+    "rating": 4.8,
+    "reviews": 112,
+    "hours": "Mon–Sat, 7 AM – 8 PM (as listed on Google Maps)",
+    "lat": 28.6411,
+    "lng": 77.3709,
+    "mapsUrl": "https://maps.google.com/?q=28.6411,77.3709"
+  },
+  "en": {
+    "hero": {
+      "kicker": "Class 1–12 · Indirapuram",
+      "title": "Strong basics,",
+      "titleAccent": "confident results.",
+      "lead": "Small batches and personal attention for school students in Indirapuram. Book a free demo class and see how we teach."
+    },
+    "marquee": ["Small batches", "Personal attention", "Regular tests", "Doubt sessions", "Parent updates", "Class 1–12"],
+    "highlights": [
+      { "title": "Teachers who explain patiently", "text": "Parents in reviews mention clear explanations and teachers who give each child time." },
+      { "title": "Small batches", "text": "Students get noticed, so doubts don't pile up." },
+      { "title": "Regular tests", "text": "Weekly practice keeps preparation on track." },
+      { "title": "Parent updates", "text": "Progress is shared with parents regularly." }
+    ],
+    "courses": [
+      { "name": "Class 1–5", "detail": "All subjects, homework support" },
+      { "name": "Class 6–8", "detail": "Maths, Science, English" },
+      { "name": "Class 9–10", "detail": "CBSE board preparation" },
+      { "name": "Class 11–12", "detail": "Physics, Chemistry, Maths" }
+    ],
+    "batches": [
+      { "name": "Morning", "timing": "7:00 – 9:00 AM" },
+      { "name": "Evening", "timing": "4:00 – 8:00 PM" }
+    ],
+    "faculty": [],
+    "results": [],
+    "fees": [],
+    "reviewThemes": ["Patient teachers", "Clear concepts", "Good results", "Caring environment", "Regular tests"],
+    "reviewCards": [
+      { "tag": "Parent", "text": "A parent says their child's maths marks improved after a few months and the teachers are very approachable." },
+      { "tag": "Student", "text": "A student mentions that doubts are cleared patiently, even outside class time." },
+      { "tag": "Trust", "text": "Several reviewers mention a friendly, disciplined environment." }
+    ],
+    "faq": [
+      { "q": "Is the demo class really free?", "a": "Yes. Tap Book a free demo class and send the message on WhatsApp. The centre will confirm a time." },
+      { "q": "Which classes do you teach?", "a": "Class 1 to 12. See the Courses section for details, or ask on WhatsApp." },
+      { "q": "What are the fees?", "a": "Fees depend on the class and batch. The centre shares them directly on WhatsApp." }
+    ],
+    "demoMessage": "Hi Sample Coaching Centre, I would like to book a free demo class.",
+    "beforeAfter": {
+      "today": ["Name, rating and phone number only", "No courses or batch timings", "Parents have to call to ask everything"],
+      "withSite": ["Courses, batches and fees in one place", "Book a demo class on WhatsApp in one tap", "Found on Google when parents search"]
+    }
+  },
+  "hi": {
+    "hero": {
+      "kicker": "कक्षा 1–12 · इंदिरापुरम",
+      "title": "मज़बूत बुनियाद,",
+      "titleAccent": "भरोसेमंद नतीजे।",
+      "lead": "इंदिरापुरम में स्कूल के बच्चों के लिए छोटे बैच और हर बच्चे पर ध्यान। फ्री डेमो क्लास बुक करें और खुद देखें।"
+    },
+    "marquee": ["छोटे बैच", "हर बच्चे पर ध्यान", "नियमित टेस्ट", "डाउट सेशन", "अभिभावकों को अपडेट", "कक्षा 1–12"],
+    "highlights": [
+      { "title": "धैर्य से समझाने वाले टीचर", "text": "रिव्यू में अभिभावक साफ़ समझाने और हर बच्चे को समय देने की बात करते हैं।" },
+      { "title": "छोटे बैच", "text": "हर छात्र पर नज़र रहती है, डाउट जमा नहीं होते।" },
+      { "title": "नियमित टेस्ट", "text": "हर हफ़्ते अभ्यास से तैयारी सही रहती है।" },
+      { "title": "अभिभावकों को अपडेट", "text": "बच्चे की प्रगति नियमित रूप से बताई जाती है।" }
+    ],
+    "courses": [
+      { "name": "कक्षा 1–5", "detail": "सभी विषय, होमवर्क मदद" },
+      { "name": "कक्षा 6–8", "detail": "गणित, विज्ञान, अंग्रेज़ी" },
+      { "name": "कक्षा 9–10", "detail": "CBSE बोर्ड तैयारी" },
+      { "name": "कक्षा 11–12", "detail": "फिज़िक्स, केमिस्ट्री, गणित" }
+    ],
+    "batches": [
+      { "name": "सुबह", "timing": "7:00 – 9:00 AM" },
+      { "name": "शाम", "timing": "4:00 – 8:00 PM" }
+    ],
+    "faculty": [],
+    "results": [],
+    "fees": [],
+    "reviewThemes": ["धैर्यवान टीचर", "साफ़ कॉन्सेप्ट", "अच्छे नतीजे", "अपनापन", "नियमित टेस्ट"],
+    "reviewCards": [
+      { "tag": "अभिभावक", "text": "एक अभिभावक बताते हैं कि कुछ महीनों में बच्चे के गणित के नंबर बढ़े और टीचर बहुत मददगार हैं।" },
+      { "tag": "छात्र", "text": "एक छात्र के अनुसार डाउट धैर्य से, क्लास के बाद भी, दूर किए जाते हैं।" },
+      { "tag": "भरोसा", "text": "कई रिव्यू में अनुशासित और दोस्ताना माहौल की बात है।" }
+    ],
+    "faq": [
+      { "q": "क्या डेमो क्लास सच में फ्री है?", "a": "हाँ। फ्री डेमो क्लास बटन दबाएँ और WhatsApp पर मैसेज भेजें। सेंटर समय बता देगा।" },
+      { "q": "किन कक्षाओं को पढ़ाते हैं?", "a": "कक्षा 1 से 12 तक। ज़्यादा जानकारी के लिए कोर्स सेक्शन देखें या WhatsApp पर पूछें।" },
+      { "q": "फीस कितनी है?", "a": "फीस कक्षा और बैच पर निर्भर है। सेंटर WhatsApp पर सीधे बताता है।" }
+    ],
+    "demoMessage": "नमस्ते सैंपल कोचिंग सेंटर, मैं फ्री डेमो क्लास बुक करना चाहता/चाहती हूँ।",
+    "beforeAfter": {
+      "today": ["सिर्फ़ नाम, रेटिंग और फ़ोन नंबर", "कोर्स और बैच टाइमिंग की जानकारी नहीं", "अभिभावकों को हर बात के लिए कॉल करना पड़ता है"],
+      "withSite": ["कोर्स, बैच और फीस एक जगह", "एक टैप में WhatsApp पर डेमो क्लास बुकिंग", "Google पर खोजने पर आसानी से मिलें"]
+    }
+  }
+}

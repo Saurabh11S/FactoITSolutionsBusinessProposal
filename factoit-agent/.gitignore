@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.vercel/
+
+# lead data stays on this machine
+data/leads.xlsx
+data/leads.pending.json
+data/~$*.xlsx
+data/screenshots/
+data/logs/
+data/.browser/
+
+# per-lead preview data files (contain business details), sample is kept
+template/src/leads/*.json
+!template/src/leads/sample-coaching.json

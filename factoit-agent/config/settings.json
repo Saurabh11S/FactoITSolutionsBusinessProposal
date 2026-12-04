@@ -1,0 +1,32 @@
+{
+  "sender": {
+    "name": "Team FactoIT Solutions",
+    "company": "FactoIT.com",
+    "site": "https://factoit.com",
+    "whatsapp": ""
+  },
+  "find": {
+    "resultsPerSearch": 40,
+    "dailyListingCap": 60,
+    "minDelayMs": 2000,
+    "maxDelayMs": 5000,
+    "browserChannel": "chrome",
+    "headless": false
+  },
+  "build": {
+    "dailyBuildCap": 20
+  },
+  "previews": {
+    "repoPath": "D:/Projects/FactoITSolutionsBusinessProposal",
+    "branch": "preview",
+    "vercelScope": "contactfactoit-7683s-projects",
+    "ttlDays": 14
+  },
+  "followups": {
+    "days": [2, 5, 9],
+    "maxSent": 2
+  },
+  "dashboard": {
+    "port": 4317
+  }
+}

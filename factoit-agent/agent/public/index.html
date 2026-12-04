@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FactoIT Approvals</title>
+<style>
+  :root {
+    --bg: #f5f6fa; --card: #ffffff; --ink: #161a2c; --muted: #636a85; --line: #e2e5ef;
+    --primary: #3245c9; --primary-ink: #fff; --ok: #14804a; --ok-bg: #e3f6ec; --warn: #a15c00; --warn-bg: #fff2dc;
+    --bad: #b42318; --bad-bg: #fde7e5; --wa: #1fa855; --chip: #eef0f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1220; --card: #171b2e; --ink: #e8eaf4; --muted: #9aa1bd; --line: #2a3050; --primary: #7d8cff; --primary-ink: #0f1220;
+      --ok: #5fd49a; --ok-bg: #133325; --warn: #ffc46b; --warn-bg: #3a2a10; --bad: #ff8a80; --bad-bg: #3a1714; --chip: #22284a; }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 15px/1.5 system-ui, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--ink); }
+  header { position: sticky; top: 0; z-index: 5; background: var(--card); border-bottom: 1px solid var(--line); }
+  .bar { max-width: 1180px; margin: 0 auto; padding: 12px 16px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  .bar h1 { font-size: 17px; margin-right: auto; }
+  nav { display: flex; gap: 6px; flex-wrap: wrap; }
+  nav button { border: 1px solid var(--line); background: transparent; color: var(--ink); padding: 7px 12px; border-radius: 999px; font: inherit; font-size: 14px; cursor: pointer; }
+  nav button.on { background: var(--primary); color: var(--primary-ink); border-color: var(--primary); }
+  nav .n { opacity: .75; margin-left: 4px; }
+  main { max-width: 1180px; margin: 0 auto; padding: 16px; display: grid; gap: 14px; }
+  .banner { padding: 10px 14px; border-radius: 10px; background: var(--warn-bg); color: var(--warn); }
+  .empty { padding: 40px; text-align: center; color: var(--muted); background: var(--card); border: 1px dashed var(--line); border-radius: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: grid; grid-template-columns: 220px 1fr; gap: 18px; }
+  .shot { width: 100%; border-radius: 10px; border: 1px solid var(--line); cursor: zoom-in; display: block; }
+  .noshot { height: 160px; display: grid; place-items: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 10px; }
+  .top { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .top h2 { font-size: 18px; }
+  .badge { font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: var(--chip); }
+  .badge.score { background: var(--ok-bg); color: var(--ok); }
+  .badge.fu { background: var(--warn-bg); color: var(--warn); }
+  .meta { color: var(--muted); font-size: 13px; margin: 4px 0 8px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13.5px; margin-bottom: 10px; }
+  .facts a { color: var(--primary); }
+  .reasons { font-size: 12.5px; color: var(--muted); margin-bottom: 10px; }
+  .tabs { display: flex; gap: 4px; margin-bottom: 6px; }
+  .tabs button { border: 1px solid var(--line); background: transparent; color: var(--muted); padding: 4px 10px; border-radius: 8px; font: inherit; font-size: 13px; cursor: pointer; }
+  .tabs button.on { color: var(--ink); border-color: var(--ink); }
+  textarea { width: 100%; min-height: 150px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: 14px/1.5 system-ui, 'Segoe UI', 'Nirmala UI', sans-serif; resize: vertical; }
+  input[type=text] { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: inherit; min-width: 0; flex: 1; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
+  .btn { border: 0; border-radius: 9px; padding: 9px 14px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
+  .btn.primary { background: var(--primary); color: var(--primary-ink); }
+  .btn.wa { background: var(--wa); color: #fff; }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+  .btn.bad { background: transparent; color: var(--bad); border: 1px solid var(--bad); }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .sendbox { margin-top: 10px; padding: 12px; border-radius: 10px; background: var(--ok-bg); display: grid; gap: 8px; }
+  .sendbox p { font-size: 13px; color: var(--ok); }
+  .preview { margin-top: 10px; }
+  .preview iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); font-size: 14px; }
+  th { color: var(--muted); font-weight: 600; }
+  .toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.show { opacity: 1; }
+  dialog { border: 0; border-radius: 12px; padding: 0; max-width: 92vw; max-height: 92vh; background: var(--card); }
+  dialog img { display: block; max-width: 92vw; max-height: 92vh; }
+  @media (max-width: 760px) { .card { grid-template-columns: 1fr; } .shotcol { max-width: 260px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>FactoIT approvals</h1>
+    <nav id="nav"></nav>
+  </div>
+</header>
+<main id="main"></main>
+<dialog id="zoom"><img alt="Google listing screenshot" /></dialog>
+<div class="toast" id="toast"></div>
+
+<script>
+const VIEWS = {
+  queue: { label: 'To approve', statuses: ['queued', 'approved'] },
+  sent: { label: 'Sent', statuses: ['sent'] },
+  replies: { label: 'Replies', statuses: ['replied', 'call'] },
+  done: { label: 'Closed', statuses: ['won', 'lost', 'closed', 'opted_out', 'skipped'] },
+  pipeline: { label: 'Pipeline', statuses: ['found', 'scored', 'enriched', 'built'] },
+  report: { label: 'Weekly report', statuses: [] },
+}
+let current = 'queue'
+try { current = localStorage.getItem('view') || 'queue' } catch (e) {}
+if (!VIEWS[current]) current = 'queue'
+let data = { leads: [], counts: {}, weekly: [] }
+const langOf = {}
+
+const $ = (s, el = document) => el.querySelector(s)
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
+
+function toast(msg) {
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show')
+  clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2200)
+}
+
+async function load() {
+  const r = await fetch('/api/leads')
+  data = await r.json()
+  render()
+}
+
+function count(view) {
+  return VIEWS[view].statuses.reduce((n, s) => n + (data.counts[s] || 0), 0)
+}
+
+function renderNav() {
+  $('#nav').innerHTML = Object.entries(VIEWS).map(([k, v]) =>
+    `<button data-view="${k}" class="${k === current ? 'on' : ''}">${v.label}${v.statuses.length ? `<span class="n">${count(k)}</span>` : ''}</button>`).join('')
+}
+
+function render() {
+  renderNav()
+  const main = $('#main')
+  const banner = data.pendingWrite ? `<div class="banner">leads.xlsx is open in Excel, so changes are waiting in leads.pending.json. Close Excel to merge them.</div>` : ''
+  if (current === 'report') { main.innerHTML = banner + reportHtml(); return }
+  const leads = data.leads.filter((l) => VIEWS[current].statuses.includes(l.status))
+  if (!leads.length) {
+    const waiting = data.counts.built || 0
+    const hint = current === 'queue' && waiting
+      ? `<p>${waiting} lead${waiting > 1 ? 's are' : ' is'} built and waiting for the previews to be published.</p>
+         <p style="margin-top:6px">Run <code>npx vercel login</code> once, then <code>npm run agent -- deploy</code>, and they will appear here.</p>
+         <p style="margin-top:12px"><button class="btn primary" data-view="pipeline">See the ${waiting} waiting lead${waiting > 1 ? 's' : ''}</button></p>`
+      : 'Nothing here right now.'
+    main.innerHTML = banner + `<div class="empty">${hint}</div>`
+    return
+  }
+  main.innerHTML = banner + leads.map(cardHtml).join('')
+}
+
+// Unsaved edits per lead and language, so switching between Hindi and English never loses text.
+const drafts = {}
+function original(l, lang) { return lang === 'hi' ? l.text_hi : l.text_en }
+function msgFor(l, lang) { return drafts[l.id]?.[lang] ?? original(l, lang) }
+
+function cardHtml(l) {
+  const lang = langOf[l.id] || 'hi'
+  const shot = l.screenshotUrl ? `<img class="shot" src="${esc(l.screenshotUrl)}" alt="Google listing of ${esc(l.name)}" loading="lazy" data-zoom>` : `<div class="noshot">No screenshot</div>`
+  const facts = [
+    l.rating && `⭐ ${esc(l.rating)} (${esc(l.reviews)})`,
+    l.phone && `📞 <a href="tel:${esc(l.telNumber)}">${esc(l.phone)}</a>`,
+    l.whatsapp_link && `<a href="${esc(l.whatsapp_link)}" target="_blank" rel="noopener">Check WhatsApp</a>`,
+    l.email && `✉️ ${esc(l.email)}`,
+    l.website ? `<a href="${esc(l.website)}" target="_blank" rel="noopener">Current website</a>` : 'No website',
+    l.maps_url && `<a href="${esc(l.maps_url)}" target="_blank" rel="noopener">Google Maps</a>`,
+    l.preview_url && `<a href="${esc(l.preview_url)}" target="_blank" rel="noopener">Preview ↗</a>`,
+    l.slug && l.preview_url && `<a href="http://localhost:5173/${esc(l.slug)}" target="_blank" rel="noopener">Local preview ↗</a>`,
+  ].filter(Boolean).map((f) => `<span>${f}</span>`).join('')
+  const editable = !l.finalNudge
+  const status = l.status
+  let actions = ''
+  if (status === 'queued') {
+    actions = `<button class="btn primary" data-act="approve">Approve</button>
+      <button class="btn ghost" data-act="save" ${editable ? '' : 'disabled'}>Save edits</button>
+      <button class="btn bad" data-act="skip">${l.isFollowup ? 'Skip this follow-up' : 'Skip lead'}</button>`
+  } else if (status === 'approved') {
+    actions = sendBox(l, lang)
+  } else if (status === 'sent') {
+    actions = `<input type="text" data-reply placeholder="What did they say? (optional)">
+      <button class="btn primary" data-act="replied">Replied</button>
+      <button class="btn ghost" data-act="call">Call booked</button>
+      <button class="btn bad" data-act="optout">Opted out</button>`
+  } else if (status === 'replied' || status === 'call') {
+    actions = `<input type="text" data-reply placeholder="Notes" value="${esc(l.reply)}">
+      <button class="btn ghost" data-act="call">Call booked</button>
+      <button class="btn primary" data-act="won">Won</button>
+      <button class="btn bad" data-act="lost">Lost</button>
+      <button class="btn bad" data-act="optout">Opted out</button>`
+  } else if (status === 'built') {
+    actions = `<span class="meta">Preview ready, waiting for deploy. It joins the queue after <code>npm run agent -- deploy</code>.</span>`
+  } else if (['skipped', 'closed', 'lost'].includes(status)) {
+    actions = l.msg_en ? `<button class="btn ghost" data-act="requeue">Back to queue</button>` : ''
+  }
+  const fuLabel = l.isFollowup ? `<span class="badge fu">${l.finalNudge ? 'Final nudge' : `Follow-up ${l.followup_n}`}</span>` : ''
+  const showText = ['queued', 'approved', 'built'].includes(status) && (l.text_en || l.text_hi)
+  return `<article class="card" data-id="${esc(l.id)}">
+    <div class="shotcol">${shot}</div>
+    <div>
+      <div class="top"><h2>${esc(l.name)}</h2><span class="badge score">Score ${esc(l.score)}</span><span class="badge">${esc(status)}</span>${fuLabel}</div>
+      <div class="meta">${esc(l.id)} · ${esc(l.area)}, ${esc(l.city)} · ${esc(l.category)}${l.owner ? ` · Owner: ${esc(l.owner)}` : ''}${l.sent_at ? ` · Sent ${esc(l.sent_at.slice(0, 10))}` : ''}${l.next_followup ? ` · Next follow-up ${esc(l.next_followup)}` : ''}</div>
+      <div class="facts">${facts}</div>
+      ${l.score_reasons ? `<div class="reasons">${esc(l.score_reasons)}</div>` : ''}
+      ${l.site_audit ? `<div class="reasons">Website check: ${esc(l.site_audit)}</div>` : ''}
+      ${/Claude: /.test(l.notes) ? `<div class="banner" style="margin-bottom:10px">${esc(l.notes.split('Claude: ')[1])}</div>` : ''}
+      ${showText ? `<div class="tabs">
+          <button data-lang="hi" class="${lang === 'hi' ? 'on' : ''}">हिंदी</button>
+          <button data-lang="en" class="${lang === 'en' ? 'on' : ''}">English</button>
+        </div>
+        <textarea data-msg ${editable && status !== 'built' ? '' : 'readonly'}>${esc(msgFor(l, lang))}</textarea>` : ''}
+      ${l.reply && !showText ? `<div class="meta">Reply: ${esc(l.reply)}</div>` : ''}
+      <div class="actions">${actions}
+        ${l.preview_url ? `<button class="btn ghost" data-preview>Show preview</button>` : ''}</div>
+      <div class="preview" hidden></div>
+    </div>
+  </article>`
+}
+
+function sendBox(l, lang) {
+  return `<div class="sendbox">
+    <p>Approved. Send it yourself, then mark it as sent. Check the number shows a WhatsApp profile first.</p>
+    <div class="actions" style="margin-top:0">
+      ${l.waNumber ? `<a class="btn wa" data-send="whatsapp" target="_blank" rel="noopener">Open in WhatsApp</a>` : `<span class="meta">No mobile number for WhatsApp.</span>`}
+      ${l.email ? `<a class="btn ghost" data-send="email">Open email</a>` : ''}
+      <button class="btn primary" data-act="sent" data-channel="whatsapp">Mark sent (WhatsApp)</button>
+      ${l.email ? `<button class="btn ghost" data-act="sent" data-channel="email">Mark sent (email)</button>` : ''}
+      <button class="btn bad" data-act="skip">Skip</button>
+    </div></div>`
+}
+
+function reportHtml() {
+  const rows = (data.weekly || []).slice().reverse()
+  const c = data.counts
+  const head = ['week', 'found', 'scored', 'dropped', 'built', 'sent', 'replies', 'calls', 'won', 'opted_out']
+  return `<table><thead><tr>${head.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>
+    ${rows.map((r) => `<tr>${head.map((h) => `<td>${esc(r[h])}</td>`).join('')}</tr>`).join('') || `<tr><td colspan="10">No activity yet.</td></tr>`}
+    </tbody></table>
+    <table style="margin-top:14px"><thead><tr><th>Status</th><th>Leads</th></tr></thead><tbody>
+    ${Object.entries(c).filter(([, n]) => n).map(([s, n]) => `<tr><td>${esc(s)}</td><td>${n}</td></tr>`).join('')}
+    </tbody></table>`
+}
+
+function leadOf(el) {
+  const card = el.closest('.card')
+  return { card, lead: data.leads.find((l) => l.id === card.dataset.id) }
+}
+
+function rememberDraft(lead, card) {
+  const t = $('[data-msg]', card)
+  if (!t || lead.finalNudge) return
+  const lang = langOf[lead.id] || 'hi'
+  drafts[lead.id] = { ...(drafts[lead.id] || {}), [lang]: t.value }
+}
+
+function editsFor(lead, card) {
+  rememberDraft(lead, card)
+  const out = {}
+  for (const [lang, text] of Object.entries(drafts[lead.id] || {})) {
+    if (text !== original(lead, lang)) out[lead.isFollowup ? `followup_${lang}` : `msg_${lang}`] = text
+  }
+  return out
+}
+
+async function act(lead, card, action, extra = {}) {
+  const body = { ...editsFor(lead, card), ...extra }
+  const reply = $('[data-reply]', card)
+  if (reply && reply.value) body.reply = reply.value
+  const r = await fetch(`/api/leads/${encodeURIComponent(lead.id)}/${action}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })
+  const res = await r.json()
+  if (!r.ok) { toast(res.error || 'Something went wrong'); return }
+  delete drafts[lead.id]
+  toast(res.saved ? 'Saved to leads.xlsx' : 'Saved to leads.pending.json (close Excel)')
+  await load()
+}
+
+document.addEventListener('click', async (e) => {
+  const t = e.target.closest('button, a, img')
+  if (!t) return
+  if (t.dataset.view && !t.closest('.card')) { current = t.dataset.view; try { localStorage.setItem('view', current) } catch (err) {} render(); return }
+  if (t.dataset.zoom !== undefined) { const d = $('#zoom'); $('img', d).src = t.src; d.showModal(); return }
+  if (!t.closest('.card')) return
+  const { card, lead } = leadOf(t)
+  if (t.dataset.lang) {
+    rememberDraft(lead, card)
+    langOf[lead.id] = t.dataset.lang
+    card.outerHTML = cardHtml(lead)
+    return
+  }
+  if (t.dataset.preview !== undefined) {
+    const box = $('.preview', card)
+    const src = lead.status === 'built' ? `http://localhost:5173/${lead.slug}` : lead.preview_url
+    if (box.hidden) { box.innerHTML = `<iframe src="${esc(src)}" title="Preview" loading="lazy"></iframe>`; box.hidden = false; t.textContent = 'Hide preview' }
+    else { box.hidden = true; box.innerHTML = ''; t.textContent = 'Show preview' }
+    return
+  }
+  if (t.dataset.send) {
+    rememberDraft(lead, card)
+    const text = msgFor(lead, langOf[lead.id] || 'hi')
+    if (t.dataset.send === 'whatsapp') t.href = `https://wa.me/${lead.waNumber}?text=${encodeURIComponent(text)}`
+    else t.href = `mailto:${encodeURIComponent(lead.email)}?subject=${encodeURIComponent(lead.subject)}&body=${encodeURIComponent(text)}`
+    return // let the link open
+  }
+  if (t.dataset.act) {
+    if (t.dataset.act === 'optout' && !confirm(`Mark ${lead.name} as opted out? They will never be contacted again.`)) return
+    t.disabled = true
+    await act(lead, card, t.dataset.act, t.dataset.channel ? { channel: t.dataset.channel } : {})
+  }
+})
+
+$('#zoom').addEventListener('click', (e) => e.currentTarget.close())
+load()
+setInterval(() => {
+  if (document.querySelector('textarea:focus, input:focus')) return
+  document.querySelectorAll('.card').forEach((card) => { const l = data.leads.find((x) => x.id === card.dataset.id); if (l) rememberDraft(l, card) })
+  load()
+}, 60000)
+</script>
+</body>
+</html>
